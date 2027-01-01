@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Jaisuryas670/Daily-coding-practices/tree/master/0001-two-sum) |
 | [0283-move-zeroes](https://github.com/Jaisuryas670/Daily-coding-practices/tree/master/0283-move-zeroes) |
+| [1672-richest-customer-wealth](https://github.com/Jaisuryas670/Daily-coding-practices/tree/master/1672-richest-customer-wealth) |
 ## Two Pointers
 |  |
 | ------- |
@@ -14,4 +15,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Jaisuryas670/Daily-coding-practices/tree/master/0001-two-sum) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/Jaisuryas670/Daily-coding-practices/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
